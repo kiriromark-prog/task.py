@@ -17,7 +17,7 @@ def main():
             due_date = input("Enter due date (YYYY-MM-DD): ")
             try:
                 task = add_task(title, description, due_date)
-                print(f"Task added successfully: {task['title']}")
+                print("Task added successfully!")
             except Exception as error:
                 print(f"Error adding task: {error}")
 
