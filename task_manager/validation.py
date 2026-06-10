@@ -26,6 +26,9 @@ def validate_task_description(description):
     if not cleaned_description:
         raise ValidationError("Task description cannot be empty.")
 
+    if len(description) > 500:
+        raise ValidationError("Task description cannot exceed 500 characters.")
+
     return cleaned_description
 
 
