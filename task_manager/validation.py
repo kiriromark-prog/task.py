@@ -47,8 +47,4 @@ def validate_due_date(due_date):
     else:
         raise ValueError("Due date must be a string in YYYY-MM-DD format.")
 
-    today = datetime.today().date()
-    if parsed_date < today:
-        raise ValueError("Due date cannot be in the past.")
-
     return parsed_date
