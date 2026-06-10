@@ -31,7 +31,7 @@ def main():
             try:
                 task_index = int(input("Enter the pending task number to mark complete: "))
                 completed_task = mark_task_as_complete(task_index)
-                print(f"Task marked as complete: {completed_task['title']}")
+                print("Task marked as complete!")
             except Exception as error:
                 print(f"Error marking task complete: {error}")
 
